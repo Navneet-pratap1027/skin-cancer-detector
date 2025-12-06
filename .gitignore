@@ -1,0 +1,7 @@
+venv/
+.venv/
+pycache/
+models/
+*.h5
+*.pt
+.DS_Store
